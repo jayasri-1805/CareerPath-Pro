@@ -1,244 +1,181 @@
-# CareerPath Pro - Personalized Career & Skill Advisor
+[//]: # "This README.md file is auto-generated, all changes to this file will be lost."
+[//]: # "To regenerate it, use `python -m synthtool`."
+<img src="https://avatars2.githubusercontent.com/u/2810941?v=3&s=96" alt="Google Cloud Platform logo" title="Google Cloud Platform" align="right" height="96" width="96"/>
 
-A modern, responsive website that helps users discover their ideal career paths through personalized assessments, skill analysis, and comprehensive career guidance.
+# [Cloud Firestore: Node.js Client](https://github.com/googleapis/nodejs-firestore)
 
-## Features
+[![release level](https://img.shields.io/badge/release%20level-stable-brightgreen.svg?style=flat)](https://cloud.google.com/terms/launch-stages)
+[![npm version](https://img.shields.io/npm/v/@google-cloud/firestore.svg)](https://www.npmjs.org/package/@google-cloud/firestore)
 
-### 🎯 Career Assessment
-- Interactive 10-question assessment
-- Real-time progress tracking
-- Personalized career recommendations
-- Detailed scoring system for different career paths
 
-### 📊 Skills Analysis
-- Visual skill level indicators
-- Technical and soft skills tracking
-- Personalized skill recommendations
-- Learning resource suggestions
 
-### 🛤️ Career Paths
-- Detailed career roadmaps
-- Learning timelines and milestones
-- Salary and demand information
-- Step-by-step progression guides
 
-### 🎨 Modern Design
-- Responsive design for all devices
-- Smooth animations and transitions
-- Accessible navigation
-- Professional UI/UX
+This is the Node.js Server SDK for [Google Cloud Firestore](https://firebase.google.com/docs/firestore/). Google Cloud Firestore is a NoSQL document database built for automatic scaling, high performance, and ease of application development.
 
-### 🤖 AI-Powered Features
-- Gemini AI integration for personalized career guidance
-- Intelligent chat assistant
-- Context-aware responses
-- Fallback system for offline functionality
+This Cloud Firestore Server SDK uses Google’s Cloud Identity and Access Management for authentication and should only be used in trusted environments. Your Cloud Identity credentials allow you bypass all access restrictions and provide read and write access to all data in your Cloud Firestore project.
 
-### 🔧 Backend API
-- RESTful API endpoints
-- User authentication and authorization
-- Assessment data storage
-- Chat session management
-- MongoDB integration
+The Cloud Firestore Server SDKs are designed to manage the full set of data in your Cloud Firestore project and work best with reliable network connectivity. Data operations performed via these SDKs directly access the Cloud Firestore backend and all document reads and writes are optimized for high throughput.
 
-## Technologies Used
+Applications that use Google&#x27;s Server SDKs should not be used in end-user environments, such as on phones or on publicly hosted websites. If you are developing a Web or Node.js application that accesses Cloud Firestore on behalf of end users, use the firebase Client SDK.
 
-### Frontend
-- **HTML5** - Semantic markup and structure
-- **CSS3** - Modern styling with Flexbox and Grid
-- **JavaScript (ES6+)** - Interactive functionality
-- **Font Awesome** - Icons and visual elements
-- **Google Fonts** - Typography (Inter font family)
+**Note:** This Cloud Firestore Server SDK does not support Firestore databases created in [Datastore mode](https://cloud.google.com/datastore/docs/firestore-or-datastore#in_datastore_mode). To access these databases, use the [Datastore SDK](https://www.npmjs.com/package/@google-cloud/datastore).
 
-### Backend
-- **Node.js** - Server runtime
-- **Express.js** - Web framework
-- **MongoDB** - Database
-- **Mongoose** - ODM for MongoDB
-- **JWT** - Authentication
-- **Gemini AI** - AI-powered career guidance
 
-## Project Structure
+A comprehensive list of changes in each version may be found in
+[the CHANGELOG](https://github.com/googleapis/nodejs-firestore/blob/main/CHANGELOG.md).
 
-```
-careerpath-pro/
-├── frontend/           # Frontend application
-│   ├── index.html      # Main HTML file
-│   ├── css/
-│   │   └── styles.css  # CSS styles and animations
-│   └── js/
-│       ├── script.js   # Main JavaScript functionality
-│       ├── assessment.js # Assessment logic
-│       ├── chat.js     # Chat widget functionality
-│       ├── gemini-config.js # AI configuration
-│       ├── home.js     # Home page functionality
-│       └── shared.js   # Shared utilities
-├── backend/            # Backend API
-│   ├── server.js       # Main server file
-│   ├── package.json    # Dependencies
-│   ├── config/         # Configuration files
-│   ├── controllers/    # Route controllers
-│   ├── middleware/     # Custom middleware
-│   ├── models/         # Database models
-│   ├── routes/         # API routes
-│   └── utils/          # Utility functions
-├── GEMINI_SETUP.md     # AI setup guide
-└── README.md           # Project documentation
+* [Cloud Firestore Node.js Client API Reference][client-docs]
+* [Cloud Firestore Documentation][product-docs]
+* [github.com/googleapis/nodejs-firestore](https://github.com/googleapis/nodejs-firestore)
+
+Read more about the client libraries for Cloud APIs, including the older
+Google APIs Client Libraries, in [Client Libraries Explained][explained].
+
+[explained]: https://cloud.google.com/apis/docs/client-libraries-explained
+
+**Table of contents:**
+
+
+* [Quickstart](#quickstart)
+  * [Before you begin](#before-you-begin)
+  * [Installing the client library](#installing-the-client-library)
+  * [Using the client library](#using-the-client-library)
+* [Samples](#samples)
+* [Versioning](#versioning)
+* [Contributing](#contributing)
+* [License](#license)
+
+## Quickstart
+
+### Before you begin
+
+1.  [Select or create a Cloud Platform project][projects].
+1.  [Enable the Cloud Firestore API][enable_api].
+1.  [Set up authentication][auth] so you can access the
+    API from your local workstation.
+
+### Installing the client library
+
+```bash
+npm install @google-cloud/firestore
 ```
 
-## Getting Started
 
-### Frontend Only (Quick Start)
-1. **Open `frontend/index.html`** in your web browser
-2. **Start exploring** the career assessment and features
-3. **No build process required** - it's ready to run!
-
-### Full Stack Setup
-1. **Backend Setup:**
-   ```bash
-   cd backend
-   npm install
-   cp config/config.env.example config/config.env
-   # Edit config/config.env with your MongoDB URI and other settings
-   npm start
-   ```
-
-2. **Frontend Setup:**
-   ```bash
-   cd frontend
-   # Open index.html in your browser or serve with a local server
-   ```
-
-3. **AI Integration (Optional):**
-   - Follow the guide in `GEMINI_SETUP.md`
-   - Configure your Gemini API key in `frontend/js/gemini-config.js`
-
-## Key Sections
-
-### 1. Hero Section
-- Eye-catching landing area with call-to-action buttons
-- Animated floating cards showcasing different skill areas
-- Gradient background with modern design
-
-### 2. Career Assessment
-- 10 carefully crafted questions covering:
-  - Work environment preferences
-  - Technical interests
-  - Learning styles
-  - Problem-solving approaches
-  - Career motivations
-- Real-time progress bar
-- Personalized results with confidence scores
-
-### 3. Skills Analysis
-- Visual skill bars with animated progress
-- Categories: Technical Skills and Soft Skills
-- Personalized recommendations for skill development
-- Resource links for learning
-
-### 4. Career Paths
-- Tabbed interface for different career options:
-  - Frontend Developer
-  - Backend Developer
-  - Full Stack Developer
-  - Data Scientist
-- Detailed roadmaps with:
-  - Learning milestones
-  - Time estimates
-  - Salary information
-  - Job market demand
-
-### 5. About Section
-- Company information and features
-- Statistics and achievements
-- Contact information
-
-## Interactive Features
-
-### Assessment Functionality
-- **Question Navigation**: Previous/Next buttons with keyboard support
-- **Option Selection**: Click to select answers with visual feedback
-- **Progress Tracking**: Real-time progress bar and question counter
-- **Results Display**: Comprehensive results with scoring breakdown
-- **Retake Option**: Ability to restart the assessment
-
-### Responsive Design
-- **Mobile-First**: Optimized for mobile devices
-- **Tablet Support**: Responsive grid layouts
-- **Desktop Enhancement**: Full-featured desktop experience
-- **Touch Support**: Swipe gestures for mobile navigation
-
-### Accessibility Features
-- **Keyboard Navigation**: Full keyboard support
-- **Focus States**: Clear focus indicators
-- **Screen Reader Friendly**: Semantic HTML structure
-- **High Contrast**: Readable color schemes
-
-## Customization
-
-### Adding New Questions
-Edit the `questions` array in `script.js`:
+### Using the client library
 
 ```javascript
-const questions = [
-    {
-        question: "Your new question here?",
-        options: [
-            "Option 1",
-            "Option 2",
-            "Option 3",
-            "Option 4"
-        ]
-    }
-    // ... existing questions
-];
+const {Firestore} = require('@google-cloud/firestore');
+
+// Create a new client
+const firestore = new Firestore();
+
+async function quickstart() {
+  // Obtain a document reference.
+  const document = firestore.doc('posts/intro-to-firestore');
+
+  // Enter new data into the document.
+  await document.set({
+    title: 'Welcome to Firestore',
+    body: 'Hello World',
+  });
+  console.log('Entered new data into the document');
+
+  // Update an existing document.
+  await document.update({
+    body: 'My first Firestore app',
+  });
+  console.log('Updated an existing document');
+
+  // Read the document.
+  const doc = await document.get();
+  console.log('Read the document');
+
+  // Delete the document.
+  await document.delete();
+  console.log('Deleted the document');
+}
+quickstart();
+
 ```
 
-### Modifying Career Paths
-Update the career path content in `index.html` and add corresponding JavaScript logic in `script.js`.
 
-### Styling Changes
-Modify `styles.css` to customize:
-- Color scheme (CSS custom properties)
-- Typography
-- Layout and spacing
-- Animations and transitions
 
-## Browser Support
+## Samples
 
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers (iOS Safari, Chrome Mobile)
+Samples are in the [`samples/`](https://github.com/googleapis/nodejs-firestore/tree/main/samples) directory. Each sample's `README.md` has instructions for running its sample.
 
-## Performance Features
+| Sample                      | Source Code                       | Try it |
+| --------------------------- | --------------------------------- | ------ |
+| Limit-to-last-query | [source code](https://github.com/googleapis/nodejs-firestore/blob/main/samples/limit-to-last-query.js) | [![Open in Cloud Shell][shell_img]](https://console.cloud.google.com/cloudshell/open?git_repo=https://github.com/googleapis/nodejs-firestore&page=editor&open_in_editor=samples/limit-to-last-query.js,samples/README.md) |
+| Quickstart | [source code](https://github.com/googleapis/nodejs-firestore/blob/main/samples/quickstart.js) | [![Open in Cloud Shell][shell_img]](https://console.cloud.google.com/cloudshell/open?git_repo=https://github.com/googleapis/nodejs-firestore&page=editor&open_in_editor=samples/quickstart.js,samples/README.md) |
+| Solution-counters | [source code](https://github.com/googleapis/nodejs-firestore/blob/main/samples/solution-counters.js) | [![Open in Cloud Shell][shell_img]](https://console.cloud.google.com/cloudshell/open?git_repo=https://github.com/googleapis/nodejs-firestore&page=editor&open_in_editor=samples/solution-counters.js,samples/README.md) |
 
-- **Optimized Images**: Efficient loading and display
-- **Smooth Animations**: Hardware-accelerated CSS transitions
-- **Lazy Loading**: Intersection Observer for animations
-- **Minimal Dependencies**: No external frameworks
 
-## Future Enhancements
 
-Potential features to add:
-- User accounts and progress saving
-- More detailed skill assessments
-- Integration with learning platforms
-- Job market data API integration
-- Social sharing features
-- Advanced analytics and reporting
+The [Cloud Firestore Node.js Client API Reference][client-docs] documentation
+also contains samples.
+
+## Supported Node.js Versions
+
+Our client libraries follow the [Node.js release schedule](https://github.com/nodejs/release#release-schedule).
+Libraries are compatible with all current _active_ and _maintenance_ versions of
+Node.js.
+If you are using an end-of-life version of Node.js, we recommend that you update
+as soon as possible to an actively supported LTS version.
+
+Google's client libraries support legacy versions of Node.js runtimes on a
+best-efforts basis with the following warnings:
+
+* Legacy versions are not tested in continuous integration.
+* Some security patches and features cannot be backported.
+* Dependencies cannot be kept up-to-date.
+
+Client libraries targeting some end-of-life versions of Node.js are available, and
+can be installed through npm [dist-tags](https://docs.npmjs.com/cli/dist-tag).
+The dist-tags follow the naming convention `legacy-(version)`.
+For example, `npm install @google-cloud/firestore@legacy-8` installs client libraries
+for versions compatible with Node.js 8.
+
+## Versioning
+
+This library follows [Semantic Versioning](http://semver.org/).
+
+
+
+This library is considered to be **stable**. The code surface will not change in backwards-incompatible ways
+unless absolutely necessary (e.g. because of critical security issues) or with
+an extensive deprecation period. Issues and requests against **stable** libraries
+are addressed with the highest priority.
+
+
+
+
+
+
+More Information: [Google Cloud Platform Launch Stages][launch_stages]
+
+[launch_stages]: https://cloud.google.com/terms/launch-stages
+
+## Contributing
+
+Contributions welcome! See the [Contributing Guide](https://github.com/googleapis/nodejs-firestore/blob/main/CONTRIBUTING.md).
+
+Please note that this `README.md`, the `samples/README.md`,
+and a variety of configuration files in this repository (including `.nycrc` and `tsconfig.json`)
+are generated from a central template. To edit one of these files, make an edit
+to its templates in
+[directory](https://github.com/googleapis/synthtool).
 
 ## License
 
-This project is open source and available under the MIT License.
+Apache Version 2.0
 
-## Support
+See [LICENSE](https://github.com/googleapis/nodejs-firestore/blob/main/LICENSE)
 
-For questions or support, please contact:
-- Email: info@careerpathpro.com
-- Phone: +1 (555) 123-4567
-
----
-
-**CareerPath Pro** - Your personalized career and skill advisor for the modern world.
+[client-docs]: https://cloud.google.com/nodejs/docs/reference/firestore/latest
+[product-docs]: https://cloud.google.com/firestore
+[shell_img]: https://gstatic.com/cloudssh/images/open-btn.png
+[projects]: https://console.cloud.google.com/project
+[billing]: https://support.google.com/cloud/answer/6293499#enable-billing
+[enable_api]: https://console.cloud.google.com/flows/enableapi?apiid=firestore.googleapis.com
+[auth]: https://cloud.google.com/docs/authentication/external/set-up-adc-local
